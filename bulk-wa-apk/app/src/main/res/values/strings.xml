@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bulk Blaster</string>
+    <string name="accessibility_label">Bulk Blaster Auto-Kirim WA</string>
+    <string name="accessibility_desc">Digunakan Bulk Blaster untuk menekan tombol Kirim dan mendeteksi status nomor WhatsApp secara otomatis.</string>
+</resources>

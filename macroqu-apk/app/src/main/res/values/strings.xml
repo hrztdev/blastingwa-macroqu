@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MacroQu</string>
+    <string name="accessibility_label">MacroQu Asisten</string>
+    <string name="accessibility_desc">Digunakan MacroQu untuk membantu otomasi tampilan dan interaksi aplikasi secara otomatis.</string>
+</resources>
